@@ -1,0 +1,13 @@
+1. Menu 8: initial total 550, booked 79, free 471.
+2. Menu 2, ID 1001: occupied EV slot found.
+3. Menu 2, ID 9999: slot not found.
+4. Menu 3, option 1: show first 20 slots sorted by distance.
+5. Menu 4, CAR, 2, TEST123: allocate nearest free CAR slot and show route.
+6. Menu 7, TEST: find reservation TEST123.
+7. Menu 5, booked slot ID: cancel reservation and free slot.
+8. Menu 6, zone 5: show shortest entrance-to-zone path.
+9. Menu 9, budget 10: show knapsack maximum value.
+10. Menu 10, 2 requests, CAR and EV: show compatible maximum matching.
+11. Menu 11: benchmark linear and binary search (measured timings vary).
+
+Delete parking_slots.csv before rerunning if you want a clean dataset.
